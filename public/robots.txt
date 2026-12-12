@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://escape-road-city-2.github.io/sitemap-index.xml
