@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://escape-road-city-2.github.io/sitemap-index.xml
+Sitemap: https://escaperoadcity2-labs.github.io/sitemap-index.xml
